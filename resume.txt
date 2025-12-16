@@ -1,0 +1,23 @@
+Virat Kohli
+Software Developer
+
+Summary
+Computer Science graduate with experience in backend and web development.
+Skilled in building applications using Microsoft technologies and databases.
+
+Skills
+- C#
+- .NET
+- ASP.NET MVC
+- SQL Server
+- HTML
+- CSS
+- Java
+- JavaScript
+
+Experience
+Worked on developing web applications using ASP.NET MVC and SQL Server.
+Implemented REST APIs and worked on database integration.
+
+Education
+Bachelor of Engineering in Computer Science

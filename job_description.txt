@@ -1,0 +1,17 @@
+Job Title: .NET Developer
+
+Job Description:
+We are looking for a .NET Developer with experience in backend development.
+The candidate should have strong knowledge of C#, .NET framework, and SQL Server.
+
+Required Skills:
+- C#
+- .NET
+- SQL
+- SQL Server
+- ASP.NET MVC
+
+Nice to Have:
+- JavaScript
+- HTML
+- CSS
